@@ -90,6 +90,7 @@ tacs.fn.format = fnFormat;
 // replacement strings
 publican.config.replace = new Map([
   [ '--ROOT--', publican.config.root ],
+  [ '__/', publican.config.root ],
   [ '--COPYRIGHT--', `&copy;<time datetime="${ tacs.fn.format.dateYear() }">${ tacs.fn.format.dateYear() }</time>` ],
   [ ' style="text-align:end"', ' class="right"' ],
   [ ' style="text-align:right"', ' class="right"' ],

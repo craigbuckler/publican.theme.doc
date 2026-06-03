@@ -4,7 +4,7 @@ ${ include('_partials/header.html') }
 <main>
 
   ${ data?.pagination &&
-    `<h1>${ data.title }${ data.pagination.pageTotal > 1 ? `, page ${ tacs.fn.format.number( data.pagination.pageCurrent1 ) } of ${ tacs.fn.format.number( data.pagination.pageTotal ) }` : ''}</h1>`
+    `<h1>${ data.title }${ data.pagination.pageTotal > 1 ? `, page ${ tacs.lib.format.number( data.pagination.pageCurrent1 ) } of ${ tacs.lib.format.number( data.pagination.pageTotal ) }` : ''}</h1>`
   }
 
   ${ data.content }
@@ -13,6 +13,6 @@ ${ include('_partials/header.html') }
 
 </main>
 
-<nav id="menudir" popover>${ tacs.fn.nav.menuMain( data.link ) }</nav>
+<nav id="menudir" popover>${ tacs.lib.nav.menuMain( tacs, data.link, 1 ) }</nav>
 
 ${ include('_partials/htmlfoot.html') }

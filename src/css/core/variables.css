@@ -72,7 +72,7 @@
 
   /* code theme */
   --color-code-fore:      light-dark(#393a34, #c5c8c6);
-  --color-code-back:      light-dark(#f2f4f6, #1d1f21);
+  --color-code-back:      var(--color-back2);
   --color-code-border:    light-dark(#dddddd, #393d41);
   --color-code-line:      light-dark(#999999, #555555);
   --color-code-comment:   light-dark(#008000, #8c8c8c);
@@ -95,8 +95,8 @@
   /* static-search styles */
   --staticsearch-fontsize: var(--fsize-0);
 
-  --staticsearch-color-back: color-mix(in oklch, var(--color-back2), transparent 40%);
-  --staticsearch-color-border: var(--color-back2);
+  --staticsearch-color-back: var(--color-back2);
+  --staticsearch-color-border: var(--color-back3);
 
   --staticsearch-color-fore0: var(--color-fore1);
   --staticsearch-color-fore1: var(--color-fore2);

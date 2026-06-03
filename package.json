@@ -1,6 +1,6 @@
 {
   "name": "publican.theme.doc",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Publican documentation theme",
   "keywords": [
     "publican",
@@ -28,9 +28,10 @@
   "dependencies": {
     "esbuild": "0.28.0",
     "publican": "0.12.1",
+    "publican.lib": "0.1.2",
     "staticsearch": "0.8.0"
   },
   "devDependencies": {
-    "livelocalhost": "1.2.5"
+    "livelocalhost": "1.2.6"
   }
 }

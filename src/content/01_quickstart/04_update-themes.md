@@ -34,7 +34,7 @@ ${ include('_partials/backnext.html') }
 
 <nav-heading id="pagecontents" popover></nav-heading>
 
-<nav id="menudir" popover>${ tacs.fn.nav.menuMain( data.link ) }</nav>
+<nav id="menudir" popover>${ tacs.lib.nav.menuMain( tacs, data.link, 1 ) }</nav>
 
 ${ include('_partials/htmlfoot.html') }
 ```
@@ -46,7 +46,7 @@ Note that Publican passes the following values to templates:
 * page [content properties](https://publican.dev/docs/reference/content-properties/) as a `data` object
 * site [global properties](https://publican.dev/docs/reference/global-properties/) as a `tacs` object (such as [menu navigation](https://publican.dev/docs/reference/global-properties/#tacsnav) and [tags](https://publican.dev/docs/reference/global-properties/#tacstag)).
 
-The [`publican.config.js` configuration script](--ROOT--quickstart/advanced-configuration/) can also append values and functions to the global `tacs` object.
+The [`publican.config.js` configuration script](__/quickstart/advanced-configuration/) can also append values and functions to the global `tacs` object.
 
 
 ## Template partials
@@ -58,7 +58,7 @@ For example, the `_partial/title.html` file provides logic to show page titles:
 ```html
 <header>
 
-  ${ tacs.fn.nav.breadcrumb( data.link ) }
+  ${ tacs.lib.nav.breadcrumb( tacs, data.link ) }
 
   <h1>${ data.title }</h1>
 

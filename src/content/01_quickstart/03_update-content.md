@@ -39,7 +39,7 @@ Note:
 
 ## Front matter
 
-[Front matter](https://publican.dev/docs/reference/front-matter/) is contained between `---` delimiters at the top of content files. These are `name: value` pairs which define meta data about the content that can be used in in [templates](--ROOT--quickstart/update-themes/).
+[Front matter](https://publican.dev/docs/reference/front-matter/) is contained between `---` delimiters at the top of content files. These are `name: value` pairs which define meta data about the content that can be used in in [templates](__/quickstart/update-themes/).
 
 ```md
 ---
@@ -60,9 +60,9 @@ The main content...
 
 You can link to any page on the site using it's absolute path, such as `/about/`.
 
-However, the `BUILD_ROOT` directory can be set in the [configuration](--ROOT--quickstart/basic-configuration/) so something other than `/` when your Publican site is hosted on a path of another site, such as `/mysite/`. The link to the About page is therefore `/mysite/about/`.
+However, the `BUILD_ROOT` directory can be set in the [configuration](__/quickstart/basic-configuration/) so something other than `/` when your Publican site is hosted on a path of another site, such as `/mysite/`. The link to the About page is therefore `/mysite/about/`.
 
-The root path can be inserted into any path using `−−ROOT−−` (defined as a [string replacement](https://publican.dev/docs/reference/publican-options/#string-replacement) in [`publican.config.js`](--ROOT--quickstart/advanced-configuration/)). You can therefore define links in markdown:
+The root path can be inserted into any path using `−−ROOT−−` (defined as a [string replacement](https://publican.dev/docs/reference/publican-options/#string-replacement) in [`publican.config.js`](__/quickstart/advanced-configuration/)). You can therefore define links in markdown:
 
 ```md
 [About page](−−ROOT−−about/)

@@ -8,4 +8,4 @@ priority: 0.2
 
 ${ data.description }
 
-${ tacs.fn.nav.tagList() }
+${ tacs.lib.nav.tagList(tacs) }

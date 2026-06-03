@@ -9,7 +9,7 @@ index: weekly
 tags: Publican, SSG, documentation, theme
 ---
 
-${ data.description } [Get started...](--ROOT--quickstart/)
+${ data.description } [Get started...](__/quickstart/)
 
 ## Documentation features
 
@@ -17,15 +17,15 @@ The theme provides a high-performance, lightweight, HTML-first static site with:
 
 * example content sections and pages
 * a full search facility
-* paginated [tag lists](--ROOT--tag/)
+* paginated [tag lists](__/tag/)
 * a responsive mobile-first layout
 * a light/dark theme switcher
 * lightweight social sharing buttons
 * SEO meta tags, [schema.org](https://schema.org/), and [Open Graph](https://ogp.me/) structured data
 * syntax color coding
-* [text](--ROOT--sitemap.txt) and [XML](--ROOT--sitemap.xml) sitemaps
-* a [robots.txt](--ROOT--robots.txt) file pointing to the sitemaps
-* a [website manifest](--ROOT--site.webmanifest)
+* [text](__/sitemap.txt) and [XML](__/sitemap.xml) sitemaps
+* a [robots.txt](__/robots.txt) file pointing to the sitemaps
+* a [website manifest](__/site.webmanifest)
 * minimal unminified CSS and JavaScript
 * [speculation rules](https://developer.mozilla.org/docs/Web/API/Speculation_Rules_API) for fast page loads
 * printer-friendly layout
@@ -45,4 +45,4 @@ The site builds in less than a second and provides:
 * function libraries to build navigation menus and format values
 * a Node.js only solution with minimal requirements
 
-[Get started...](--ROOT--quickstart/)
+[Get started...](__/quickstart/)

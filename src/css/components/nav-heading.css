@@ -21,7 +21,7 @@ body:has(nav-heading:empty) {
   border-inline-end: var(--layout-margin-sidebar) solid var(--color-back2);
   background-color: var(--color-back2);
   overflow-block: auto;
-  overscroll-behavior: none;
+  overscroll-behavior: contain;
   transition: transform 0.3s ease;
 
   &:popover-open {
@@ -71,6 +71,7 @@ body:has(nav-heading:empty) {
     padding-inline: 0;
     border: 0 none;
     background-color: transparent;
+    overscroll-behavior: auto;
 
   }
 

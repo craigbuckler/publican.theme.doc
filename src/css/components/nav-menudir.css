@@ -10,7 +10,7 @@
   border: 0 none;
   background-color: var(--color-back2);
   overflow-block: auto;
-  overscroll-behavior: none;
+  overscroll-behavior: contain;
   transition: transform 0.3s ease;
 
   &:popover-open {

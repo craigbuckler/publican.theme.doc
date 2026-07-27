@@ -15,6 +15,7 @@ The theme is configured using two configuration files.
 
 `.env.dev` provides the development build configuration parameters. Change the values below `# site setup` to configure the site:
 
+{{ .env.dev }}
 ```ini
 # build mode
 NODE_ENV=development
@@ -67,7 +68,7 @@ Note that `SITE_THEMEHUE` is a single value between 0 and 360 on the color wheel
 
 `.env.prod` provides the production build configuration parameters where they differ from `.env.dev`:
 
-
+{{ .env.prod }}
 ```ini
 # Overrides .env.dev defaults
 

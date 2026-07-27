@@ -21,6 +21,7 @@ You can either:
 
 1. [fork the repository](https://github.com/craigbuckler/publican.theme.doc/fork) and clone it.
 
+   {{ terminal }}
    ```bash
    git clone git@github.com:<your-id>/publican.theme.doc.git
    ```
@@ -30,6 +31,7 @@ You can either:
 
 Enter the theme directory and install the dependencies (the [Publican](https://www.npmjs.com/package/publican) static site generator and [LiveLocalhost](https://www.npmjs.com/package/livelocalhost) development server):
 
+{{ terminal }}
 ```bash
 cd publican.theme.doc
 npm install
@@ -40,12 +42,14 @@ npm install
 
 To build the site and launch a development server run:
 
+{{ terminal }}
 ```bash
 npm start
 ```
 
 The log shows the server's address:
 
+{{ terminal }}
 ```bash
 [livelocalhost] development server started: http://localhost:8281/
 ```
@@ -59,6 +63,7 @@ To stop the server, press <kbd>Ctrl</kbd> | <kbd>Cmd</kbd> + <kbd>C</kbd> in the
 
 To build a production copy of the site with minified HTML files, run:
 
+{{ terminal }}
 ```bash
 npm run build
 ```

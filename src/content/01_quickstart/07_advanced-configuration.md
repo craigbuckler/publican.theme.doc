@@ -28,8 +28,13 @@ You can add your own Publican customisations as necessary.
 
 ## Function libraries
 
-The theme provides the following code libraries in the `lib` directory.
+This theme imports the [publican.lib](https://www.npmjs.com/package/publican.lib) library in `publican.config.js` for:
 
-* `hooks.js`: Publican [event hook functions](https://publican.dev/docs/reference/event-functions/)
-* `format.js`: date, number, and similar formatting functions
-* `nav.js`: navigation generation functions for menus, breadcrumbs, pagination, etc.
+* [event hook functions](https://github.com/craigbuckler/publican.lib#event-hook-functions)
+
+* date and number [formatting functions](https://github.com/craigbuckler/publican.lib#event-hook-functions)
+
+* menus, breadcrumbs, and pagination [navigation functions](https://github.com/craigbuckler/publican.lib#navigation-functions).
+
+
+The `lib` directory contains custom functions used by this theme only.

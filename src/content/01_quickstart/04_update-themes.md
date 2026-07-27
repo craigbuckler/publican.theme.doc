@@ -16,6 +16,7 @@ Templates are provided in `src/template/`. These define the HTML structure where
 
 The `default.html` template is used by most pages. It `include`s partials from the `_partials` sub-directory and the page content defined in `${ data.content }`:
 
+{{ `default.html` template }}
 ```html
 ${ include('_partials/htmlhead.html') }
 ${ include('_partials/header.html') }
@@ -55,6 +56,7 @@ Partial files contain snippets which can separate logic or be reused in differen
 
 For example, the `_partial/title.html` file provides logic to show page titles:
 
+{{ `_partial/title.html` partial }}
 ```html
 <header>
 

@@ -90,6 +90,14 @@ body, h2, h3 {
 		}
 	}
 
+	&.language-ini dfn {
+		border-color: #0598e0;
+
+		&::before {
+			background-image: url(../../media/icons/ini.svg);
+		}
+	}
+
 	&.language-txt dfn {
 		border-color: #777;
 
@@ -121,10 +129,10 @@ body, h2, h3 {
 
 }
 
-pre[class*="language-"],
+pre:has(code[class*="language-"]),
 code {
   font-family: var(--font-mono);
-	font-size: var(--fsize-0);
+	font-size: var(--fsize--1);
 	font-style: normal;
 	line-height: 1.3;
 	direction: ltr;
@@ -146,20 +154,21 @@ pre, pre > code {
 }
 
 /* code block */
-pre[class*="language-"] {
+pre:has(code[class*="language-"]) {
+	position: relative;
 	padding: 1em;
 	margin-block: 2rem;
 	overflow: auto;
 }
 
-.filename + pre[class*="language-"] {
+.filename + pre:has(code[class*="language-"]) {
 	padding-block-start: 0.5em;
 	margin-block-start: 0;
 	border-start-start-radius: 0;
 }
 
 :not(pre) > code[class*="language-"],
-pre[class*="language-"], .copycode {
+pre:has(code[class*="language-"]), .copycode {
 	background-color: var(--color-code-back);
 	border-radius: 0.4rem;
 }
@@ -258,7 +267,7 @@ pre[class*="language-"], .copycode {
 }
 
 /* copy text */
-pre[class*="language-"][tabIndex] {
+pre[tabIndex] {
 
 	outline-offset: 0;
 	background-position: calc(100% - 0.2em) 0.2em;

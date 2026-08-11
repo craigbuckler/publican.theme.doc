@@ -103,7 +103,7 @@
   --staticsearch-color-fore2: var(--color-fore3);
 
   --staticsearch-color-link: var(--color-hint1);
-  --staticsearch-color-visited: var(--color-fore4);
+  --staticsearch-color-visited: var(--color-hint1);
 
   --staticsearch-color-shadow: rgba(0,0,0,0.5);
   --staticsearch-color-backdrop: color-mix(in oklch, var(--color-back1), transparent 20%);

@@ -116,6 +116,10 @@ a:hover, a:active, a:focus {
   color: var(--color-fore2);
 }
 
+a[href^="tel:"], a[href^="mailto:"] {
+  white-space: nowrap;
+}
+
 a.headlink {
   visibility: hidden;
   font-size: 0.85em;

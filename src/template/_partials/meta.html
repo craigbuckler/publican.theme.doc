@@ -13,8 +13,6 @@
 
   </div>
 
-  ${ include('_partials/pagetags.html') }
-
   ${ include('_partials/share.html') }
 
   ${ data?.related?.length ? `
@@ -23,5 +21,7 @@
       ${ data.related.slice(0,3).map(p => tacs.fn.articleLink(p)).join('') }
     </ol></nav>
   ` : '' }
+
+  ${ include('_partials/pagetags.html') }
 
 </aside>

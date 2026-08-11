@@ -9,6 +9,7 @@
     background-color: #fff !important;
     border-color: #888 !important;
     text-decoration-color: #888 !important;
+    overflow: visible !important;
   }
 
   *::before,
@@ -32,7 +33,7 @@
   h3 { font-size: 14px !important; }
 
   main {
-    column-width: 24em;
+    column-width: 27em;
     column-gap: 4em;
     padding-block: 0 !important;
 
@@ -128,6 +129,15 @@
     content: " (" attr(href) ")";
     font-size: 12px !important;
     font-style: italic;
+  }
+
+  .print {
+    display: block;
+    text-align: center;
+
+    strong {
+      display: block;
+    }
   }
 
 }

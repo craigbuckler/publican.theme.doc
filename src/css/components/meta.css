@@ -1,9 +1,11 @@
 .meta {
 
+  font-size: var(--fsize--1);
   margin-block-start: 8em;
 
-  &, h2 {
-    font-size: var(--fsize--1);
+  h2 {
+    margin-block-start: 3em;
+    font-size: var(--fsize-1);
   }
 
   div {

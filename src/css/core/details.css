@@ -74,8 +74,4 @@ nav {
     text-decoration: underline;
   }
 
-  strong {
-    color: var(--color-fore2);
-  }
-
 }

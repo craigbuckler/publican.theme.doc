@@ -2,6 +2,7 @@
 const cfgShare = {
   selector  : '.share',
   appHash   : '#shareapp',
+  printHash : '#print',
   width     : 800,
   height    : 800,
   margin    : 20
@@ -18,8 +19,11 @@ Array.from( document.querySelectorAll( cfgShare.selector ) ).forEach(share => {
 
   // enable app links
   if (navigator.share) {
-    Array.from( share.querySelectorAll( '[hidden]' ) ).forEach(applink => applink.removeAttribute('hidden'));
+    Array.from( share.querySelectorAll(`[hidden]:has(a[href$="${ cfgShare.appHash }"])`) ).forEach(applink => applink.removeAttribute('hidden'));
   }
+
+  // activate hidden print
+  Array.from( share.querySelectorAll(`[hidden]:has(a[href$="${ cfgShare.printHash }"])`) ).forEach(applink => applink.removeAttribute('hidden'));
 
 });
 
@@ -29,6 +33,17 @@ function shareHandler(e) {
 
   const t = e?.target?.closest('a');
   if (!t) return;
+
+  // print
+  if (t.hash === cfgShare.printHash) {
+
+    event.preventDefault();
+
+    // print page
+    window.print();
+
+    return;
+  }
 
   // share API?
   if (t.hash === cfgShare.appHash) {

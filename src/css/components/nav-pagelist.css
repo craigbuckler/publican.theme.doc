@@ -8,8 +8,27 @@ nav.pagelist {
   }
 
   li {
-    margin-block-start: 0.2em;
+    margin-block-start: 1em;
     margin-inline-start: 1em;
+  }
+
+  a {
+    display: block;
+    text-decoration: none;
+    color: var(--color-fore4);
+  }
+
+  strong {
+    display: block;
+    color: var(--color-hint1);
+  }
+
+  a:hover, a:active, a:focus {
+
+    strong {
+      text-decoration: underline;
+      color: var(--color-fore2);
+    }
   }
 
 }

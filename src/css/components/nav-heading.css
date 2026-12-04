@@ -10,9 +10,9 @@ body:has(nav-heading:empty) {
 
 #pagecontents {
 
-  display: none;
-  font-size: var(--fsize--1);
+  display: block;
   position: fixed;
+  font-size: var(--fsize--1);
   inline-size: min(var(--layout-sidebar), 100vi);
   block-size: auto;
   inset: var(--header-height) 0 0 auto;
@@ -23,9 +23,9 @@ body:has(nav-heading:empty) {
   overflow-block: auto;
   overscroll-behavior: contain;
   transition: transform 0.3s ease;
+  transform: translateX(100%);
 
   &:popover-open {
-    display: block;
     transform: none;
 
     @starting-style {
@@ -72,6 +72,7 @@ body:has(nav-heading:empty) {
     border: 0 none;
     background-color: transparent;
     overscroll-behavior: auto;
+    transform: none;
 
   }
 
